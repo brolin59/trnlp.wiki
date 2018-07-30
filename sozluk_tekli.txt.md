@@ -17,4 +17,10 @@ gösterir. 1. sütundaki kelimelerin içinde sık kullanılan bazı kelimelerin 
 
 gibi...
 
+Sözlükte kullanılan bayrak ifadeler:
+
+YUM : Ünsüz Yumuşaması
+UZT : Ünsüz Türemesi
+SZD : Ünlü Düşmesi
+
 Sözlük dosyasında __yanlışlar__ yada __eksikler__ olabilir. Zaman içerisinde yanlışların düzeltileceğini ve eksiklerin tamamlanacağını düşünüyorum.
