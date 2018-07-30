@@ -20,5 +20,7 @@ Ek tablolarındaki sütunların açıklamaları;
 ***
 
 İlk başta eklerin alabilecekleri tüm olasılıkları veri tabanına yazarak tek tek denemek mantıklı gelmişti fakat sonrasında bu şekilde ek bulmanın çok uzun sürdüğünü anladım. Bu yüzden sistemi değiştirdim. Şu anda ekleri direk listelerden okuyorum ve 5. sütundaki kurallara bağlı olarak arka arkaya sıralıyorum. Yani aslında şu anda 
-``if __name__ == '__main__':``
+```python
+if __name__ == '__main__':
+```
 kodunun altındaki kodlar işlevsel değil. Belki ileride lazım olur düşüncesi ile bu kodları silmedim.
