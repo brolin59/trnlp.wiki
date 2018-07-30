@@ -10,7 +10,7 @@ Yazılımın alt yapısını oluşturan sözlük dosyasıdır. Her satır bir ke
 
 gösterir. 1. sütundaki kelimelerin içinde sık kullanılan bazı kelimelerin yapım eki almış hali de mevcuttur. Eğer bir kelime birden fazla kelime türünü içinde barındırıyorsa her biri ayrı satıra yazılır. Örneğin 'al' kelimesi hem ****isim**** hem ****sıfat**** hem de ****fiil**** olabilir. Bunların her biri ****ayrı satıra**** yazılır.
 
-3. Sütundaki ses olayları da bir ****bayrak ifade**** ve ****parantez içinde**** kelimenin ses olayından sonraki hali şeklinde tutulur. Örneğin ****'akışkanlık'**** kelimesinde ünsüz yumuşaması özelliği ****'YUM'**** ifadesi ile belirtilirken hemen yanına parantez içinde ****'akışkanlığ'**** şeklinde ses olayından sonraki hali belirtilmiştir.
+Üçüncü sütundaki ses olayları da bir ****bayrak ifade**** ve ****parantez içinde**** kelimenin ses olayından sonraki hali şeklinde tutulur. Örneğin ****'akışkanlık'**** kelimesinde ünsüz yumuşaması özelliği ****'YUM'**** ifadesi ile belirtilirken hemen yanına parantez içinde ****'akışkanlığ'**** şeklinde ses olayından sonraki hali belirtilmiştir.
 
 * hafızlık	isim	YUM(hafızlığ)	0	0
 * hak	isim	UZT(hakk)	din b.	0
