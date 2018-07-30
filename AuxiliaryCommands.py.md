@@ -15,8 +15,10 @@ replace komutu tüm eşleşmeleri değiştirir. nth_replace sadece n ile belirti
 
 Örneğin:
 
-``yazi = 'deneme'
-nth_replace(yazi, 'e', 'a', 2)``
+```python
+yazi = 'deneme'
+nth_replace(yazi, 'e', 'a', 2)
+```
 
 dename
 
