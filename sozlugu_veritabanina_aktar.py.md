@@ -1,0 +1,1 @@
+### sozlugu_veritabanina_aktar.py
