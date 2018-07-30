@@ -8,7 +8,7 @@ Welcome to the PYTHON TURKÇE DOĞAL DİL İŞLEME - TURKISH NLP wiki!
 "AuxiliaryCommands.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/AuxiliaryCommands.py
 
 **Data/**
-sozlugu_veritabanina_aktar.py
+"https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/sozlugu_veritabanina_aktar.py":sozlugu_veritabanina_aktar.py
 sozluk_tekli.txt
 tr_NLP.sqlite
 
