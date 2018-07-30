@@ -1,0 +1,1 @@
+### sozluk_tekli.txt
