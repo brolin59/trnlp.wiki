@@ -4,7 +4,8 @@ Welcome to the PYTHON TURKÇE DOĞAL DİL İŞLEME - TURKISH NLP wiki!
 
 **Auxiliary/**
 "Tr_Suffix_to_Vt.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/Tr_Suffix_to_Vt.py
-TurkishGrammer.py
+"TurkishGrammer.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/TurkishGrammer.py
+
 
 **Data/**
 sozlugu_veritabanina_aktar.py
