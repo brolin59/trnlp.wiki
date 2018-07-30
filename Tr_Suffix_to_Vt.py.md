@@ -7,13 +7,17 @@ Yapım ekleri kısmı devre dışı bırakıldı çünkü nihai amacım cümle a
 Yeni ek listesi eklenir ise ek_tipleri ve ek_max_per sözlüğüne ekleme yapılmalıdır.
 
 Ek tablolarındaki sütunların açıklamaları;
-* 0. sütun : Ekin numarası
-* 1. sütun : Ekin grup numarası (Şu anda kullanılmıyor.)
-* 2. sütun : Ekin adı/tanımı (Bu kısım veri olarak kullanılmıyor. Sadece anlaşılırlık daha iyi olsun diye bu sütun var.)
-* 3. sütun : Ekin tanımı
-* 4. sütun : Ekin regex kodu
-* 5. sütun : Bu ekten önce gelebilecek eklerin numaraları. -1 ise kökü/gövdeyi ifade eder.
-* 6. sütun : Ekten önce gelebilecek harfin türü. 0 ise sessiz harf, 1 ise sesli harf, 2 ise her ikisi de gelebilir. (Şu anda bu değişken kullanılmıyor.)
+
+***
+0. sütun : Ekin numarası
+1. sütun : Ekin grup numarası (Şu anda kullanılmıyor.)
+2. sütun : Ekin adı/tanımı (Bu kısım veri olarak kullanılmıyor. Sadece anlaşılırlık daha iyi olsun diye bu sütun var.)
+3. sütun : Ekin tanımı
+4. sütun : Ekin regex kodu
+5. sütun : Bu ekten önce gelebilecek eklerin numaraları. -1 ise kökü/gövdeyi ifade eder.
+6. sütun : Ekten önce gelebilecek harfin türü. 0 ise sessiz harf, 1 ise sesli harf, 2 ise her ikisi de gelebilir. (Şu anda bu değişken kullanılmıyor.)
+
+***
 
 İlk başta eklerin alabilecekleri tüm olasılıkları veri tabanına yazarak tek tek denemek mantıklı gelmişti fakat sonrasında bu şekilde ek bulmanın çok uzun sürdüğünü anladım. Bu yüzden sistemi değiştirdim. Şu anda ekleri direk listelerden okuyorum ve 5. sütundaki kurallara bağlı olarak arka arkaya sıralıyorum. Yani aslında şu anda 
 ``if __name__ == '__main__':``
