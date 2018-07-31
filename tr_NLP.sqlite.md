@@ -13,13 +13,14 @@ Birinci sütundaki kelimelerin içinde sık kullanılan bazı kelimelerin yapım
 
 Üçüncü sütundaki ses olayları da bir bayrak ifade ve parantez içinde kelimenin ses olayından sonraki hali şeklinde tutulur. Örneğin 'akışkanlık' kelimesinde ünsüz yumuşaması özelliği 'YUM' ifadesi ile belirtilirken hemen yanına parantez içinde 'akışkanlığ' şeklinde ses olayından sonraki hali belirtilmiştir.
 
-hafızlık	isim	YUM(hafızlığ)	0	0
-hak	isim	UZT(hakk)	din b.	0
+* hafızlık	isim	YUM(hafızlığ)	0	0
+* hak	isim	UZT(hakk)	din b.	0
 gibi...
 
 Sözlükte kullanılan bayrak ifadeler:
 
-YUM : Ünsüz Yumuşaması
-UZT : Ünsüz Türemesi
-SZD : Ünlü Düşmesi
+* YUM : Ünsüz Yumuşaması
+* UZT : Ünsüz Türemesi
+* SZD : Ünlü Düşmesi
+
 Sözlük dosyasında yanlışlar yada eksikler olabilir. Zaman içerisinde yanlışların düzeltileceğini ve eksiklerin tamamlanacağını düşünüyorum.
