@@ -6,11 +6,18 @@ Welcome to the PYTHON TURKÇE DOĞAL DİL İŞLEME - TURKISH NLP wiki!
 "Tr_Suffix_to_Vt.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/Tr_Suffix_to_Vt.py
 "TurkishGrammer.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/TurkishGrammer.py
 "AuxiliaryCommands.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/AuxiliaryCommands.py
+"FileOperation.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/FileOperation.py
 
 **Data/**
 "kisaltmalar_veritabanina_ekle.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/kisaltmalar_veritabanina_ekle.py
 "ShortList.txt":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/ShortList.txt
-tr_NLP.sqlite
+"tr_NLP.sqlite":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/tr_NLP.sqlite
 
 **Morphological/**
-MorphologicalLR.py
+"MorphologicalLR.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/MorphologicalLR.py
+
+**Statistic/**
+"TextStatistic.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/TextStatistic.py
+
+**Tokenization/**
+"SentenceTokenization.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/SentenceTokenization.py
