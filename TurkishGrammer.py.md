@@ -15,7 +15,9 @@ Gelen string(yazı) veriyi büyük harfe çevirir.
 ### char_gram(word, n=2) fonksiyonu:
 
 Kelimenin harflerinin n'li durumunu çıkarır.
-Örneğin; char_gram('deneme', 2) ==> ['de', 'en', 'ne', 'em', 'me']
+Örneğin;  
+char_gram('deneme', 2)  
+==> ['de', 'en', 'ne', 'em', 'me']
 
 ### word_gram(word_list: list, n=2) fonksiyonu:
 
