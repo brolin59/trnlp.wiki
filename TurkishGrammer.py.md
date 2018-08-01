@@ -16,8 +16,10 @@ Gelen string(yazı) veriyi büyük harfe çevirir.
 
 Kelimenin harflerinin n'li durumunu çıkarır.
 Örneğin;  
+``` python
 char_gram('deneme', 2)  
-==> ['de', 'en', 'ne', 'em', 'me']
+```
+>>> ['de', 'en', 'ne', 'em', 'me']
 
 ### word_gram(word_list: list, n=2) fonksiyonu:
 
