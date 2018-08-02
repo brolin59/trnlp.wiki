@@ -6,7 +6,6 @@ Welcome to the PYTHON TURKÇE DOĞAL DİL İŞLEME - TURKISH NLP wiki!
 
 **Auxiliary/**
 "Tr_Suffix_to_Vt.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/Tr_Suffix_to_Vt.py
-"TurkishGrammer.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/TurkishGrammer.py
 "AuxiliaryCommands.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/AuxiliaryCommands.py
 "FileOperation.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/FileOperation.py
 
@@ -23,3 +22,6 @@ Welcome to the PYTHON TURKÇE DOĞAL DİL İŞLEME - TURKISH NLP wiki!
 
 **Tokenization/**
 "SentenceTokenization.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/SentenceTokenization.py
+
+**TurkishGrammer/**
+"TurkishGrammer.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/TurkishGrammer.py
