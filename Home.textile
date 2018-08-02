@@ -11,8 +11,7 @@ Welcome to the PYTHON TURKÇE DOĞAL DİL İŞLEME - TURKISH NLP wiki!
 "FileOperation.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/FileOperation.py
 
 **Data/**
-"kisaltmalar_veritabanina_ekle.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH- 
-NLP/wiki/kisaltmalar_veritabanina_ekle.py
+"kisaltmalar_veritabanina_ekle.py":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/kisaltmalar_veritabanina_ekle.py
 "ShortList.txt":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/ShortList.txt
 "tr_NLP.sqlite":https://github.com/brolin59/PHYTON-TURKCE-DOGAL-DIL-ISLEME---TURKISH-NLP/wiki/tr_NLP.sqlite
 
