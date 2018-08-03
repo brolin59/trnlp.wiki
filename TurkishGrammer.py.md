@@ -1,21 +1,33 @@
 ## TurkishGrammer.py
 
+(English translation made by google translate.)
+
 ### wordtoten(word) fonksiyonu:
 
 Gelen kelimeyi, sesli harfler "1", sessiz harfler "0" olmak üzere sayıya çevirir. String olarak geri döndürür.
 
+The incoming word is converted to numbers with vowel letters "1" and quiet letters "0". Returns it as a String.
+
 ### to_lower(word) fonksiyonu:
 
-Gelen string(yazı) veriyi küçük harfe çevirir.
+Gelen string(yazı) veriyi küçük harfe çevirir.  
 
-### to_upper(word) fonksiyonu:
+Converts incoming string(text) to lowercase.  
 
-Gelen string(yazı) veriyi büyük harfe çevirir.
+### to_upper(word) fonksiyonu:  
+
+Gelen string(yazı) veriyi büyük harfe çevirir.  
+
+The incoming string(text) is converted to upper case.  
 
 ### char_gram(word, n=2) fonksiyonu:
 
-Kelimenin harflerinin n'li durumunu çıkarır.
+Kelimenin harflerinin n'li durumunu çıkarır.  
 Örneğin;  
+
+__Indicates the n-state of the word letters.__  
+__For example;__  
+
 ``` python
 char_gram('deneme', 2)  
 ```
