@@ -4,14 +4,14 @@
 
 Şapkalı harfleri normale çeviriyoruz.
 ('â', 'a'), ('ê', 'e'), ('î', 'i'), ('ô', 'o'), ('û', 'u')
-***
-We are translating the hat letters to normal.
+
+> We are translating the hat letters to normal.
 
 ### son_sesli_bul(kelimecik):
 
 Fonksiyona gelen yazının son sesli harfini bulur.
-***
-Finds the last vowel of the text in the function.
+
+> Finds the last vowel of the text in the function.
 
 ### ClsEkBul(word):
 
@@ -20,12 +20,12 @@ MorphologicalLR sözlük ve kural tabanlı çalışan kök/gövde ve kelimenin e
 Şu an için yapım eklerini tanımlamadım. Sözlüğü oluşturmak baya bir meşakkatli oldu ve çok zamanımı aldı. Halen eksikleri ve yanlışları olmasına rağmen yine de iş görür durumda sözlük dosyası. Sözlük dosyasını Data/tr_NLP.sqlite içinde bulabilirsiniz.
 
 Kelime kök/gövde ve eklerini bulmak için yazdığım algoritmanın örnek kullanımı şu şekildedir:
-***
-MorphologicalLR is an algorithm I have prepared to find dictionary and rule-based root / stem and camel inserts. Since I am still in the test phase, there may be some mistakes. We can still say we're at work.
 
-I have not identified the construction inserts for the moment. Creating the dictionary was a bit of a hassle and took a lot of time. The dictionary file is still in the works if it is still missing and there are mistakes. You can find the dictionary file in Data / tr_NLP.sqlite.
+> MorphologicalLR is an algorithm I have prepared to find dictionary and rule-based root / stem and camel inserts. Since I am still in the test phase, there may be some mistakes. We can still say we're at work.
 
-The example usage of the algorithm I wrote to find the word stem / body and its attachments is as follows:
+> I have not identified the construction inserts for the moment. Creating the dictionary was a bit of a hassle and took a lot of time. The dictionary file is still in the works if it is still missing and there are mistakes. You can find the dictionary file in Data / tr_NLP.sqlite.
+
+> The example usage of the algorithm I wrote to find the word stem / body and its attachments is as follows:
 
 ```python
 from Morphological.MorphologicalLR import ClsEkBul as cb
@@ -38,8 +38,8 @@ Eklere ayrılmış hali : ['oğul(isim)+um(2-1. tekil kişi){içe}+un(17-Tamlama
 ```
 
 Kelime ve kural tabanlı bir yapı oluşturduğumuz için çoğu zaman birden fazla sonuç dönecektir. Örneğin;
-***
-Since we are building a structure based on words and rules, we will often have more than one result. For example;
+
+> Since we are building a structure based on words and rules, we will often have more than one result. For example;
 
 ```python
 from Morphological.MorphologicalLR import ClsEkBul as cb
