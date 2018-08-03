@@ -8,6 +8,14 @@ Yeni ek listesi eklenir ise ek_tipleri ve ek_max_per sözlüğüne ekleme yapıl
 
 Ek tablolarındaki sütunların açıklamaları;
 
+> All suffixes are permutated within the rules given in the append tables, and all possible suffixes are written to the database.
+
+> The buildups have been disabled because my ultimate goal is to be able to do sentence analysis so it's enough for me to reach the belly of the sheep.
+
+> If a new addition list is added, it must be added to the additional_extensions and ek_max_per_prices.
+
+> Explanations of columns on supplementary tables;
+
 ***
 0. sütun : Ekin numarası
 1. sütun : Ekin grup numarası (Şu anda kullanılmıyor.)
