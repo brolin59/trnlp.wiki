@@ -9,11 +9,8 @@ Yeni ek listesi eklenir ise ek_tipleri ve ek_max_per sözlüğüne ekleme yapıl
 Ek tablolarındaki sütunların açıklamaları;
 
 > All suffixes are permutated within the rules given in the append tables, and all possible suffixes are written to the database.
-
 > The buildups have been disabled because my ultimate goal is to be able to do sentence analysis so it's enough for me to reach the belly of the sheep.
-
 > If a new addition list is added, it must be added to the additional_extensions and ek_max_per_prices.
-
 > Explanations of columns on supplementary tables;
 
 ***
@@ -27,8 +24,20 @@ Ek tablolarındaki sütunların açıklamaları;
 
 ***
 
+0. column: suffix number
+1. column: suffix group number (not used at present)
+2. column: suffix name / description (This section is not used as data, it is just for clarity.
+3. column: suffix definition
+4. column: suffix regex code
+5. column: Numbers of suffixes that can occur before this suffix. -1 means root / body.
+6. column: suffix the type of harfin that can come first. 0 is a quiet letter, 1 is a vowel, 2 is both. (Currently, this variable is not used.)
+
+***
+
 İlk başta eklerin alabilecekleri tüm olasılıkları veri tabanına yazarak tek tek denemek mantıklı gelmişti fakat sonrasında bu şekilde ek bulmanın çok uzun sürdüğünü anladım. Bu yüzden sistemi değiştirdim. Şu anda ekleri direkt listelerden okuyorum ve 5. sütundaki kurallara bağlı olarak arka arkaya sıralıyorum. Yani aslında şu anda 
 ```python
 if __name__ == '__main__':
 ```
 kodunun altındaki kodlar işlevsel değil. Belki ileride lazım olur düşüncesi ile bu kodları silmedim.
+
+> The codes below the code are not functional. Maybe I'll need these codes in the future I did not delete the code.
