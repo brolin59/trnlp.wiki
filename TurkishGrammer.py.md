@@ -68,7 +68,6 @@ In Turkish, n and b quiet letters do not lie side by side except for compound wo
 
 Türkçe bir sözcüğün sonunda süreksiz yumuşak sessiz (b, c, d, g) bulunmaz, böyle sesler süreksiz sert sessizlere (p, ç, t, k) dönüşür. True yada False döndürür.
 
-
 At the end of a Turkish word, there is no discontinuous soft silence (b, c, d, g), such voices turn into discontinuous hard silences (p, ç, t, k). Returns true yada false.
 
 ### trmi_ilk2_sessiz_uyumu(word) fonksiyonu:
@@ -92,3 +91,5 @@ Certain consonant pairs may be found at the end of a word or syllable. Returns t
 Bu kurala göre, sert sessizlerden sonra sert sessiz veya sert karşılığı bulunmayan yumuşak sessiz gelebilir. “ç - f - h - k - p - s - ş – t” harflerinden sonra “ç - f - h - k - p - s - ş - t - l - m - n - r – y” harfleri gelmelidir. Sert karşılığı bulunmayan yumuşak sessizlerden sonra tüm sessizler gelebilir. “l - m - n - r – y” harflerinden sonra bütün sessiz harfler gelebilir. Sert karşılığı bulunan yumuşak sessizlerden sonra yumuşak sessizler gelebilir. “b - c - d - g - ğ - j - v – z” harflerinden sonra “b - c - d - g - ğ - j - v - z - l - m - n - r – y” harfleri gelmelidir. True yada False döndürür.
 
 According to this rule, after a hard quieter, a hard quieter or a soft quieter may be absent. Must follow the letters "ç - f - h - k - p - s - t - l - m - n - r - y" after the letters "ç - f - h - k - p - s - t - t". All the silence can come after the soft silent, which is hardly affordable. After the letters "l - m - n - r - y" all the quiet letters can come. Soft silences may come after soft hard silences. "b - c - d - g - j - v - z - l - m - n - r - y" after the letters "b - c - d - g - g - v - z". Returns true or false.
+
+Note : The Turkish words which do not comply with the above mentioned letter harmony are the words entered from the foreign languages ​​of turkish.
