@@ -59,4 +59,4 @@ txt_file_path ile belirtilen .txt uzantılı yazı dosyasını olduğu gibi aça
 
 folder_path ile belirtilen klasör içerisindeki tüm .txt uzantılı yazı dosyalarını hafızaya alır. Tüm alt klasörleri de tarar. Str olarak geri döndürür.
 
-> It memorizes all text files with extension .txt in folder specified by folder_path. All subfolders are also scanned.   > Returns to Str.
+> It memorizes all text files with extension .txt in folder specified by folder_path. All subfolders are also scanned. Returns to Str.
