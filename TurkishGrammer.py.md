@@ -1,7 +1,5 @@
 ## TurkishGrammer.py
 
-(English translation made by google translate.)
-
 ### wordtoten(word) fonksiyonu:
 
 Gelen kelimeyi, sesli harfler "1", sessiz harfler "0" olmak üzere sayıya çevirir. String olarak geri döndürür.
