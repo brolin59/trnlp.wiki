@@ -7,7 +7,7 @@ Süresi ölçülecek fonksiyonun bir satır üzerine '@timing' yazmanız yeterli
 ***
 I use it to measure the duration of the functions.
 Just type '@timing' on a line of the function to be measured.
-
+> 
 ### unrepeated_list(lst) fonksiyonu:
 
 Listeyi tekrarsız yapar.
