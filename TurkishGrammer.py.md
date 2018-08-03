@@ -80,6 +80,8 @@ In Turkish the word can not begin with two consonants. Returns true yada false.
 
 Türkçe’de sözcük üç sessiz harf ile bitemez. True yada False döndürür.
 
+In Turkish, the word can not end with three consonants. Returns True or False.
+
 ### trmi_son2_sessiz_uyumu(word) fonksiyonu:
 
 Sözcük ya da hece sonunda belirli ünsüz çiftleri bulunabilir. True yada False döndürür.
