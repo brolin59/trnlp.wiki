@@ -19,7 +19,7 @@ Ek tablolarındaki sütunların açıklamaları;
 2. sütun : Ekin adı/tanımı (Bu kısım veri olarak kullanılmıyor. Sadece anlaşılırlık daha iyi olsun diye bu sütun var.)
 3. sütun : Ekin tanımı
 4. sütun : Ekin regex kodu
-5. sütun : Bu ekten önce gelebilecek eklerin numaraları. -1 ise kökü/gövdeyi ifade eder.
+5. sütun : Bu ekten sonra gelebilecek eklerin numaraları. -1 ise kökü/gövdeyi ifade eder. 0 ise son ektir.
 6. sütun : Ekten önce gelebilecek harfin türü. 0 ise sessiz harf, 1 ise sesli harf, 2 ise her ikisi de gelebilir. (Şu anda bu değişken kullanılmıyor.)
 
 ***
@@ -29,7 +29,7 @@ Ek tablolarındaki sütunların açıklamaları;
 2. column: suffix name / description (This section is not used as data, it is just for clarity.
 3. column: suffix definition
 4. column: suffix regex code
-5. column: Numbers of suffixes that can occur before this suffix. -1 means root / body.
+5. column: Numbers of attachments that may come after this line. -1 means root / body. 0 is the last.
 6. column: suffix the type of harfin that can come first. 0 is a quiet letter, 1 is a vowel, 2 is both. (Currently, this variable is not used.)
 
 ***
