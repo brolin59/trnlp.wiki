@@ -1,6 +1,6 @@
 ### Tr_Suffix_to_Vt.py
 
-Tüm ekleri, ek tablolarında verilen kurallar çerçevesinde permutasyon yapılarak olası tüm ek dizilimlerini veritabanına yazar.
+Tüm ekleri, ek tablolarında verilen kurallar çerçevesinde permutasyon yapılarak olası tüm ek dizilimlerini veritabanına yazar. (Bu kısım iptal edildi. Daha hızlı olduğu için ekler direkt olarak listelerden okunuyor.)
 
 Yapım ekleri kısmı devre dışı bırakıldı çünkü nihai amacım cümle analizi yapabilmek olduğundan kelimenin gövdesine ulaşmak şu anda benim için yeterli.
 
