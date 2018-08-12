@@ -33,8 +33,8 @@ kelime = cb.('oğlumun')
 print('Kelime kök/gövdesi : ', kelime.stems)
 print('Eklere ayrılmış hali : ', kelime.result)
   
-Kelime kök/gövdesi : ['oğul(isim)']
-Eklere ayrılmış hali : ['oğul(isim)+um(2-1. tekil kişi){içe}+un(17-Tamlama eki){içe}']
+Kelime kök/gövdesi : ['oğl{oğul}(isim)']
+Eklere ayrılmış hali : ['oğl{oğul}(isim)+um(1. Tekil Kişi İyelik Eki){içe-2}+un(İlgi Hal Eki/Tamlayan Eki){içe-17}']
 ```
 
 Kelime ve kural tabanlı bir yapı oluşturduğumuz için çoğu zaman birden fazla sonuç dönecektir. Örneğin;
@@ -47,6 +47,6 @@ kelime = cb.('aldım')
 print('Kelime kök/gövdesi : ', kelime.stems)
 print('Eklere ayrılmış hali : ', kelime.result)
   
-Kelime kök/gövdesi : ['al(isim)', 'al(fiil)']
-Eklere ayrılmış hali : ['al(fiil)+dı(1-Bilinen Geçmiş Zaman){fçe}+m(26-1. tekil kişi){fçe}', 'al(isim)+dı(2-Hikaye){iefe}+m(9-1. tekil kişi){iefe}']
+Kelime kök/gövdesi : ['al(isim)', 'al(sıfat)', 'al(fiil)']
+Eklere ayrılmış hali : ['al(isim)+dı(Hikaye){iefe-2}+m(1. Tekil Kişi){iefe-9}', 'al(sıfat)+dı(Hikaye){iefe-2}+m(1. Tekil Kişi){iefe-9}', 'al(fiil)+dı(Bilinen Geçmiş Zaman){fçe-1}+m(1. tekil kişi){fçe-24}']
 ```
