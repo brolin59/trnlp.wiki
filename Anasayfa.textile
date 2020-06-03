@@ -1,5 +1,0 @@
-Welcome to the PYTHON TURKÇE DOĞAL DİL İŞLEME - TURKISH NLP wiki!
-
-(English translation made by google translate.)
-
-**Klasör yapısı :**
