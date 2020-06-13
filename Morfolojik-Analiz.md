@@ -1,10 +1,12 @@
 ## trnlp.morphology.TrnlpWord
 
-***TrnlpWord klası sözlük ve kural tabanlı*** çalışan kök/gövde ve kelimenin eklerini bulmak için hazırladığım bir algoritmadır.
+***TrnlpWord klası sözlük ve kural tabanlı*** çalışan, kelimenin kök/gövde ve eklerini bulmak için hazırladığım bir algoritmadır.
 
 trnlp bir kelimeyi analiz edebilmek için öncelikle sözlük yardımıyla  kelimenin muhtemel köklerini bulur. Muhtemel köklerden geri kalan kısım ekler olarak ayrılır. Sırasıyla eklerden yapım ekleri ve çekim ekleri türetilmeye çalışılır. Eğer tüm harfler kullanılarak bir sonuca ulaşılmışsa bir sözlük şeklinde sonuç listesine eklenir. Eğer sonuç bulunamadıysa boş liste döndürür.
 
-TrnlpWord klasından bir obje türetildikten sonra .setword komutu ile ***yeni kelime analizi*** yapılmalıdır. Her bir obje üretildiğinde obje ile birlikte birçok sözlük dosyası da üretildiğinden sürekli yeni obje tanımlanması bellek yönetiminde sorun çıkarabilir. Bu yüzden tek bir örnek üzerinden yeni kelimelerin analizinin yapılması daha sağlıklı olacaktır.
+TrnlpWord klasından bir obje türetildikten sonra .setword komutu ile ***yeni kelime analizi*** yapılmalıdır. Her bir yeni obje türetildiğinde obje ile birlikte birçok sözlük dosyası da oluşturulduğundan sürekli yeni obje tanımlanması bellek yönetiminde sorun çıkarabilir. Bu yüzden tek bir örnek üzerinden yeni kelimelerin analizinin yapılması daha sağlıklı olacaktır.
+
+Benim bilgisayarımda (İntel i5-2450M işlemci 4GB Bellek) kelime uzunluklarına bağlı olarak 1 saniyede yapılabilen analiz sayısı 2250 ile 3000 arasında değişmektedir.
   
 ***Kelime kök/gövde ve eklerini*** bulmak için yazdığım algoritmanın örnek kullanımı şu şekildedir:
 
@@ -39,4 +41,21 @@ print(obj.get_base)
 print(obj.get_base_type)
 
 >> "isim,sıfat"
+```
+
+### ***obj.get_stem, obj.get_stem_type***
+Kelimenin bulunan muhtemel gövdesini, ve türünü döndürür. 
+
+``` python
+from trnlp import TrnlpWord
+
+obj = TrnlpWord()
+obj.setword("arkadaşlar")
+print(obj.get_stem)
+
+>> "arkadaş"
+
+print(obj.get_stem_type)
+
+>> "isim"
 ```
