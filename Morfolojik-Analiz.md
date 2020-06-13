@@ -26,6 +26,7 @@ print(obj)
 
 ```
 
+---
 ### ***obj.get_base, obj.get_base_type***
 Kelimenin bulunan muhtemel kökünü, ve türünü döndürür. 
 
@@ -43,6 +44,7 @@ print(obj.get_base_type)
 >> "isim,sıfat"
 ```
 
+---
 ### ***obj.get_stem, obj.get_stem_type***
 Kelimenin bulunan muhtemel gövdesini, ve türünü döndürür. 
 
@@ -58,4 +60,19 @@ print(obj.get_stem)
 print(obj.get_stem_type)
 
 >> "isim"
+```
+
+---
+### ***obj.spelling()***
+Kelimenin hecelerini liste içerisinde döndürür. Kelme hecelenemiyorsa boş liste döndürür.
+
+``` python
+from trnlp import TrnlpWord
+
+obj = TrnlpWord()
+obj.setword("arkadaşlar")
+print(obj.spelling())
+
+>> ['ar', 'ka', 'daş', 'lar']
+
 ```
