@@ -212,7 +212,7 @@ print(obj.spelling())
 
 ---
 
-### ***.is_negative***
+### ***.is_negative()***
 Kelimenin "olumlusuz" olup olmadığını denetler ve 0 ile 1 arasında float değer döndürür.
 
 ``` python
@@ -244,6 +244,26 @@ print(obj.is_negative())
 
 >> 1.0
 
+```
+
+---
+
+### ***.is_plural()***
+Kelimenin "çoğul" olup olmadığını denetler ve 0 ile 1 arasında float değer döndürür.
+
+``` python
+from trnlp import TrnlpWord
+
+obj = TrnlpWord()
+obj.setword("gelmemişler")
+print(obj.is_plural())
+
+>> 0.6666666666666666
+
+obj.setword("orman")
+print(obj.is_plural())
+
+>> 1.0
 ```
 
 ---
