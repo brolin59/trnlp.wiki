@@ -229,3 +229,20 @@ print(obj.is_negative())
 >> 1.0
 
 ```
+
+### ***.s_base(rlist=None) -> list***
+Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde kökü en kısa olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir. Örn;
+
+``` python
+obj.s_base(obj.s_suffix())
+# Tüm çözümler içerisinde en az ek almış ve en kısa köke sahip sonuçlar döndürülecektir.
+```
+
+### ***.l_base() -> list***
+Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde kökü en uzun olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
+
+### ***.s_suffix() -> list***
+Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde en az ek almış olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
+
+### ***.l_suffix() -> list***
+Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde en az ek almış olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
