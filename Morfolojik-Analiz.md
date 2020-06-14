@@ -101,7 +101,7 @@ print(obj.get_stem_type)
 ```
 
 ### ***.get_morphology***
-Dilimizin doğası gereği bir kelime için birden fazla doğru çözümleme yapmak mümkündür. trnlp motfolojik çözümleme yaparken her bir çözümleme için bir sözlük değişkeninde oluşturur. .get_morphology komutu birçok çözümleme içerisinden en muhtemel çözümün sözlük değişkenini döndürmeye çalışır.
+Dilimizin doğası gereği bir kelime için birden fazla doğru çözümleme yapmak mümkündür. trnlp motfolojik çözümleme yaparken her bir çözümleme için bir sözlük değişkeni oluşturur. .get_morphology komutu birçok çözümleme içerisinden en muhtemel çözümün sözlük değişkenini döndürmeye çalışır.
 
 ``` python
 from trnlp import TrnlpWord
@@ -176,7 +176,7 @@ print(writeable(obj.get_morphology))
 
 >> arka(isim,sıfat)+daş{İi}[4_26]+lar{Çe}[1_1]
 
-print(writeable(obj.get_morphology, True))
+print(writeable(obj.get_morphology, long=True))
 
 >> arka(isim,sıfat)+daş{İsimden İsim Yapım Eki}[4_26]+lar{Çokluk Eki}[1_1]
 
