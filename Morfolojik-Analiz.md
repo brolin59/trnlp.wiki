@@ -55,6 +55,8 @@ print(obj)
 
 Sözlük kullanımının aktif yada pasif seçiminin ***kelime girişinden önce*** yapılması gerekmektedir.
 
+---
+
 ### ***.usemain***
 Özel isimler sözlüğünün kullanımını aktif/pasif duruma getirir. True yada False boolen değerlerine eşitlenebilir.
 
@@ -65,6 +67,8 @@ Sözlük kullanımının aktif yada pasif seçiminin ***kelime girişinden önce
 Kısaltmalar sözlüğünün kullanımını aktif/pasif duruma getirir. True yada False boolen değerlerine eşitlenebilir.
 
 Sözlük dosyalarının ayrıntıları için wiki sayfasının ***Sözlükler*** bölümünü inceleyebilirsiniz.
+
+---
 
 ### ***.get_base ve .get_base_type***
 Kelimenin bulunan muhtemel kökünü, ve türünü döndürür. 
@@ -83,6 +87,8 @@ print(obj.get_base_type)
 >> "isim,sıfat"
 ```
 
+---
+
 ### ***.get_stem ve .get_stem_type***
 Kelimenin bulunan muhtemel gövdesini, ve türünü döndürür. 
 
@@ -99,6 +105,8 @@ print(obj.get_stem_type)
 
 >> "isim"
 ```
+
+---
 
 ### ***.get_morphology***
 Dilimizin doğası gereği bir kelime için birden fazla doğru çözümleme yapmak mümkündür. trnlp motfolojik çözümleme yaparken her bir çözümleme için bir sözlük değişkeni oluşturur. .get_morphology komutu birçok çözümleme içerisinden en muhtemel çözümün sözlük değişkenini döndürmeye çalışır.
@@ -150,6 +158,8 @@ print(obj.get_morphology)
 
 ```
 
+---
+
 ### ***.get_inf***
 Olası tüm çözümlerin listesini verir.
 
@@ -163,6 +173,8 @@ print(obj.get_inf)
 >> [{'base': 'arka', 'verifiedBase': 'arka', 'baseType': ['isim', 'sıfat'], 'baseProp': ['0'], 'etymon': 'Türkçe', 'event': 0, 'currentType': ['isim,sıfat', 'isim', 'isim'], 'purview': '0', 'orgWord': 'arkadaşlar', 'word': 'arkadaşlar', 'suffixes': ['daş', 'lar'], 'suffixPlace': [(4, 26), (1, 1)], 'suffixTypes': ['İi', 'Çe'], 'suffixProp': [(2, 4), (2,)], 'residual': ''}, {'base': 'arka', 'verifiedBase': 'arka', 'baseType': ['isim', 'sıfat'], 'baseProp': ['0'], 'etymon': 'Türkçe', 'event': 0, 'currentType': ['isim,sıfat', 'isim', 'fiil'], 'purview': '0', 'orgWord': 'arkadaşlar', 'word': 'arkadaşlar', 'suffixes': ['daş', 'lar'], 'suffixPlace': [(4, 26), (1, 52)], 'suffixTypes': ['İi', 'EfKe3ç'], 'suffixProp': [(2, 4), (2,)], 'residual': ''}, {'base': 'arka', 'verifiedBase': 'arka', 'baseType': ['isim', 'sıfat'], 'baseProp': ['0'], 'etymon': 'Türkçe', 'event': 0, 'currentType': ['isim,sıfat', 'isim', 'fiil', 'fiil'], 'purview': '0', 'orgWord': 'arkadaşlar', 'word': 'arkadaşlar', 'suffixes': ['daş', 'la', 'r'], 'suffixPlace': [(4, 26), (5, 2), (2, 8)], 'suffixTypes': ['İi', 'İf', 'Gz'], 'suffixProp': [(2, 4), (2, 10), (1,)], 'residual': ''}]
 
 ```
+
+---
 
 ### ***writeable(inf_dict: dict, long=False) -> str***
 writeable fonksiyonu çözümleme sonucunda oluşturulan sözlüklerin standart formatta yazılmasını sağlar. "long" parametresi True yada False olabilir. "long" parametresi yazdırılan standart format içerisindeki ek açıklamalarının kısaltma yada normal şekilde yazılmasını sağlar.
@@ -182,6 +194,8 @@ print(writeable(obj.get_morphology, long=True))
 
 ```
 
+---
+
 ### ***.spelling()***
 Kelimenin hecelerini liste içerisinde döndürür. Kelime hecelenemiyorsa boş liste döndürür.
 
@@ -195,6 +209,8 @@ print(obj.spelling())
 >> ['ar', 'ka', 'daş', 'lar']
 
 ```
+
+---
 
 ### ***.is_negative***
 Kelimenin "olumlusuz" olup olmadığını denetler ve 0 ile 1 arasında float değer döndürür.
@@ -230,6 +246,8 @@ print(obj.is_negative())
 
 ```
 
+---
+
 ### ***.s_base(rlist=None) -> list***
 Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde kökü en kısa olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir. Örn;
 
@@ -238,11 +256,11 @@ obj.s_base(obj.s_suffix())
 # Tüm çözümler içerisinde en az ek almış ve en kısa köke sahip sonuçlar döndürülecektir.
 ```
 
-### ***.l_base() -> list***
+### ***.l_base(rlist=None) -> list***
 Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde kökü en uzun olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
 
-### ***.s_suffix() -> list***
+### ***.s_suffix(rlist=None) -> list***
 Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde en az ek almış olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
 
-### ***.l_suffix() -> list***
+### ***.l_suffix(rlist=None) -> list***
 Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde en az ek almış olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
