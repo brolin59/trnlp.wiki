@@ -4,7 +4,7 @@
 
 trnlp bir kelimeyi analiz edebilmek için öncelikle sözlük yardımıyla  kelimenin muhtemel köklerini bulur. Muhtemel köklerden geri kalan kısım, ekler olarak ayrılır. Sırasıyla eklerden yapım ekleri ve çekim ekleri türetilmeye çalışılır. Eğer tüm harfler kullanılarak bir sonuca ulaşılmışsa bir sözlük şeklinde sonuç listesine eklenir. Eğer sonuç bulunamadıysa boş liste döndürür.
 
-TrnlpWord klasından bir obje türetildikten sonra ***.setword*** komutu ile ***yeni kelime analizi*** yapılmalıdır. Her bir yeni obje türetildiğinde obje ile birlikte birçok sözlük dosyası da oluşturulduğundan sürekli yeni obje tanımlanması aşırı bellek tüketimine yol açacaktır. Bu yüzden tek bir örnek üzerinden yeni kelimelerin analizinin yapılması daha sağlıklı olacaktır.
+TrnlpWord klasından bir obje türetildikten sonra ***.setword(str)*** fonksiyonu ile ***yeni kelime analizi*** yapılmalıdır. Her bir yeni obje türetildiğinde obje ile birlikte birçok sözlük dosyası da oluşturulduğundan sürekli yeni obje tanımlanması aşırı bellek tüketimine yol açacaktır. Bu yüzden tek bir örnek üzerinden yeni kelimelerin analizinin yapılması daha sağlıklı olacaktır.
 
 Benim bilgisayarımda (İntel i5-2450M işlemci 4GB Bellek) kelime uzunluklarına bağlı olarak 1 saniyede yapılabilen analiz sayısı 2250 ile 3000 arasında değişmektedir.
   
