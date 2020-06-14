@@ -263,4 +263,4 @@ Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içe
 Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde en az ek almış olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
 
 ### ***.l_suffix(rlist=None) -> list***
-Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde en az ek almış olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
+Parametresiz kullanıldığında çözümleme sonucu bulunan tüm sonuçlar içerisinde en fazla ek almış olan çözümlemeleri liste içerisinde döndürür. Eğer çözümleme yapılamamışsa boş liste döndürür. s_base(), l_base(), s_suffix(), l_suffix() fonksiyonları birbirlerine parametre olarak gönderilebilir.
