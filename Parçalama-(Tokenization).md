@@ -25,13 +25,13 @@ metin = """Saçma ve Gereksiz Bir Yazı.
 Metni harf ve sayı grubu haricindeki tüm karakterlerden parçalar. Boşluklar silinir. "sw" parametresi ile kullanıldığında stopwords listesi içerisindeki kelimeleri temizler. İstenildiği takdirde trnlp ile gelen hazır durak kelimeler listesi ile birlikte kullanılabilir. Bu durumda parametre sw=stopwords şeklinde girilmelidir.
 
 ``` python
-from trnlp import tokenization
+from trnlp import *
 
 print(simple_token(metin))
 
 >> ['Saçma', 've', 'Gereksiz', 'Bir', 'Yazı', '.', 'Bakkaldan', '5', 'TL', "'", 'lik', '2', 'çikola', '-', 'ta', 'al', '.', '12', '.', '02', '.', '2018', 'tarihinde', 'saat', 'tam', '15', ':', '45', "'", 'te', 'yap', '-', 'malıyız', 'bu', 'işi', '.', 'Tamam', 'mı', '?', 'Benimle', 'esatmahmutbayol', '@', 'gmail', '.', 'com', 'adresinden', 'iletişime', 'geçebilirsin', '.', 'Yarışta', '1', '.', 'oldu', '.', 'Doç', '.', 'Dr', '.', 'Esat', 'Bayol', "'", 'un', '(', 'Böyle', 'bir', 'ünvanım', 'yok', '!', ')', 'yanından', 'geliyorum', '.', '12', 'p', '.', 'm', '.', 'mi', 'yoksa', '12', 'a', '.', 'm', '.', 'mi', '?', '100', 'milyon', 'insan', 'gelmiş', '!', 'www', '.', 'deneme', '.', 'com', '.', 'tr', 'adresinden', 'sitemizi', 'inceleyebilirsin', '.', '24', 'Eylül', '2018', 'Pazartesi', 'günü', 'ge', '-', 'lecekmiş', '.', '19', 'Mayıs', "'", 'ı', 'coşkuyla', 'kutladık', '.']
 
-print(simple_token(metin, stop=stopwords))
+print(simple_token(metin, sw=stopwords))
 
 >> ['Saçma', 'Gereksiz', 'Yazı', '.', 'Bakkaldan', '5', 'TL', "'", 'lik', '2', 'çikola', '-', 'ta', 'al', '.', '12', '.', '02', '.', '2018', 'tarihinde', 'saat', 'tam', '15', ':', '45', "'", 'te', 'yap', '-', 'malıyız', 'işi', '.', '?', 'Benimle', 'esatmahmutbayol', '@', 'gmail', '.', 'com', 'adresinden', 'iletişime', 'geçebilirsin', '.', 'Yarışta', '1', '.', 'oldu', '.', 'Doç', '.', 'Dr', '.', 'Esat', 'Bayol', "'", 'un', '(', 'ünvanım', 'yok', '!', ')', 'yanından', 'geliyorum', '.', '12', 'p', '.', 'm', '.', '12', 'a', '.', 'm', '.', '?', '100', 'milyon', 'insan', 'gelmiş', '!', 'www', '.', 'deneme', '.', 'com', '.', 'tr', 'adresinden', 'sitemizi', 'inceleyebilirsin', '.', '24', 'Eylül', '2018', 'Pazartesi', 'günü', 'ge', '-', 'lecekmiş', '.', '19', 'Mayıs', "'", 'ı', 'coşkuyla', 'kutladık', '.']
 
@@ -41,7 +41,7 @@ print(simple_token(metin, stop=stopwords))
 Metni boşluklardan parçalar. Boşluklar silinir.  "sw" parametresi ile kullanıldığında stopwords listesi içerisindeki kelimeleri temizler. İstenildiği takdirde trnlp ile gelen hazır durak kelimeler listesi ile birlikte kullanılabilir. Bu durumda parametre sw=stopwords şeklinde girilmelidir.
 
 ``` python
-from trnlp import tokenization
+from trnlp import *
 
 print(whitespace_token(metin))
 
@@ -53,7 +53,7 @@ print(whitespace_token(metin))
 Metin içerisindeki kelimeleri listeler. Rakam içeren gruplar listelenmez.  "stop" parametresi ile kullanıldığında stopwords listesi içerisindeki kelimeleri temizler. İstenildiği takdirde trnlp ile gelen hazır durak kelimeler listesi ile birlikte kullanılabilir. Bu durumda parametre ***stop=stopwords*** şeklinde girilmelidir. Ön tanımlı olarak rakamları da yakalar. Eğer rakam istemiyorsa ***numbers=False*** girilmelidir.
 
 ``` python
-from trnlp import tokenization
+from trnlp import *
 
 print(word_token(metin))
 
@@ -68,7 +68,7 @@ print(word_token(metin))
 trnlp "Tokenization" işlemi bir cümleyi yada metni daha küçük anlamlı birimlere ayırmayı hedefler. Bu amaçla metin içerisindeki tarih, saat, kısaltma, finansal ifadeler, telefon numaraları, web sitesi, e-posta adreslerini indeksler. TrnlpToken klasından bir örnek oluşturduktan sonra settext() fonksiyonu ile yeni metin girişleri yapılabilir.
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -78,7 +78,7 @@ obj.settext(metin)
 ### ***.tokens***
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -91,7 +91,7 @@ print(obj.tokens)
 ### ***.spans***
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -104,7 +104,7 @@ print(obj.spans)
 ### ***.types***
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -117,7 +117,7 @@ print(obj.types)
 ### ***.wordtoken***
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -130,7 +130,7 @@ print(obj.wordtoken)
 ### ***.phrasetoken***
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -143,7 +143,7 @@ print(obj.phrasetoken)
 ### ***.wordcounter***
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -157,7 +157,7 @@ print(obj.wordcounter)
 zip token liste formatı : [(token_1:str, token_tipi_1:str, token_span_1:tupple),...]
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -175,7 +175,7 @@ zip token liste formatı : [(token_1:str, token_tipi_1:str, token_span_1:tupple)
 ***UYARI:*** Bu fonsiyon obje içerisindeki diğer değişkenleri ***değiştirmez.*** Yani sonradan kullanılmak isteniyorsa sonuç bir değişkene atanmalıdır. Örneğin; 
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
@@ -199,7 +199,7 @@ Kullanım şekli clean_punch() fonksiyonu ile aynıdır. Durak kelimeleri temizl
 zip token liste formatı : [(token_1:str, token_tipi_1:str, token_span_1:tupple),...]
 
 ``` python
-from trnlp import TrnlpToken
+from trnlp import *
 
 obj = TrnlpToken()
 obj.settext(metin)
