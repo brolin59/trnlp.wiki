@@ -1,8 +1,8 @@
 ### ***trnlp.helper.levenshtein_distance(fword: str, sword: str) -> int***
-Levenshtein distance algoritması iki kelimenin birbirlerine olan uzaklığını verir.
-:param fword: İlk kelime
-:param sword: İkinci kelime
-:return: int olarak Levenshtein uzaklığı
+Levenshtein distance algoritması iki kelimenin birbirlerine olan uzaklığını verir. 
+:param fword: İlk kelime 
+:param sword: İkinci kelime 
+:return: int olarak Levenshtein uzaklığı 
 
 ### ***trnlp.helper.to_lower(word: str) -> str***
 Gelen string(yazı) veriyi küçük harfe çevirir.
