@@ -180,7 +180,7 @@ print(obj.get_inf)
 writeable fonksiyonu çözümleme sonucunda oluşturulan sözlüklerin standart formatta yazılmasını sağlar. "long" parametresi True yada False olabilir. "long" parametresi yazdırılan standart format içerisindeki ek açıklamalarının kısaltma yada normal şekilde yazılmasını sağlar.
 
 ``` python
-from trnlp import TrnlpWord
+from trnlp import TrnlpWord, writeable
 
 obj = TrnlpWord()
 obj.setword("arkadaşlar")
