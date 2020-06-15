@@ -1,7 +1,7 @@
-### ***count_all_txt(folder_path, ngram=1) -> dict***
+### ***trnlp.file_prossesing.count_all_txt(folder_path, ngram=1) -> dict***
 "folder_path" parametresi ile belirtilen klasör ve alt klasörlerindeki tüm .txt uzantılı dosyaları okuyarak içerisindeki kelimeleri sayar ve sözlük olarak döndürür. "ngram" parametresi kelimelerin kaçarlı gruplar halinde sayılacağını belirler. "ngram" parametresi ön tanımlı olarak 1'dir. 
 
-### ***unitoascii(string: str) -> str***
+### ***trnlp.tokenization.unitoascii(string: str) -> str***
 
 Bu fonksiyon bir metni Türkçe için biraz daha genişletilmiş Ascii karakter setine dönüştürür. trnlp parçalama işlemi yapmadan önce girilen metni bu fonksiyon ile dönüştürür.
 
@@ -21,7 +21,7 @@ metin = """Saçma ve Gereksiz Bir Yazı.
 
 ---
 
-### ***simple_token(utext: str, sw=None) -> list***
+### ***trnlp.tokenization.simple_token(utext: str, sw=None) -> list***
 Metni harf ve sayı grubu haricindeki tüm karakterlerden parçalar. Boşluklar silinir. "sw" parametresi ile kullanıldığında stopwords listesi içerisindeki kelimeleri temizler. İstenildiği takdirde trnlp ile gelen hazır durak kelimeler listesi ile birlikte kullanılabilir. Bu durumda parametre sw=stopwords şeklinde girilmelidir.
 
 ``` python
@@ -37,7 +37,7 @@ print(simple_token(metin, stop=stopwords))
 
 ```
 
-### ***whitespace_token(utext: str, sw=None) -> list***
+### ***trnlp.tokenization.whitespace_token(utext: str, sw=None) -> list***
 Metni boşluklardan parçalar. Boşluklar silinir.  "sw" parametresi ile kullanıldığında stopwords listesi içerisindeki kelimeleri temizler. İstenildiği takdirde trnlp ile gelen hazır durak kelimeler listesi ile birlikte kullanılabilir. Bu durumda parametre sw=stopwords şeklinde girilmelidir.
 
 ``` python
@@ -49,7 +49,7 @@ print(whitespace_token(metin))
 
 ```
 
-### ***word_token(utext: str, numbers=True, stop=None) -> list***
+### ***trnlp.tokenization.word_token(utext: str, numbers=True, stop=None) -> list***
 Metin içerisindeki kelimeleri listeler. Rakam içeren gruplar listelenmez.  "stop" parametresi ile kullanıldığında stopwords listesi içerisindeki kelimeleri temizler. İstenildiği takdirde trnlp ile gelen hazır durak kelimeler listesi ile birlikte kullanılabilir. Bu durumda parametre ***stop=stopwords*** şeklinde girilmelidir. Ön tanımlı olarak rakamları da yakalar. Eğer rakam istemiyorsa ***numbers=False*** girilmelidir.
 
 ``` python
