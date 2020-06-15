@@ -151,7 +151,7 @@ print(obj.wordcounter)
 ```
 
 ### ***.ziptoken***
-zip token liste formatı : [(token_1, token_tipi_1, token_span_1),...]
+zip token liste formatı : [(token_1:str, token_tipi_1:str, token_span_1:tupple),...]
 
 ``` python
 from trnlp import TrnlpToken
@@ -166,6 +166,8 @@ print(obj.ziptoken)
 
 ### ***clean_punch(self, zip_list=None) -> list***
 Metin içerisindeki noktalama, boşluk ve enter karakterlerini temizler. Fakat tarih, saat vb. tiplerin içerisindeki noktalama işaretlerini ***temizlemez***. Tüm noktalama işaretlerinin temizlenmesi isteniyorsa simple_token, whitespace_token, word_token fonksiyonları kullanılmalıdır. "zip_list" parametresi "ziptoken" tipinde girişi kabul eder. Ve çıkış olarak ta "ziptoken" tipinde çıkış alınır. "clean_stopwords" fonksiyonu ile birbirlerine parametre olarak gönderilebilir.
+
+zip token liste formatı : [(token_1:str, token_tipi_1:str, token_span_1:tupple),...]
 
 ***UYARI:*** Bu fonsiyon obje içerisindeki diğer değişkenleri ***değiştirmez.*** Yani sonradan kullanılmak isteniyorsa sonuç bir değişkene atanmalıdır. Örneğin; 
 
@@ -186,6 +188,8 @@ print(obj.clean_punch(obj.clean_stopwords())) # Hem durak kelimeler hem de nokta
 
 ### ***clean_stopwords(self, zip_list=None) -> list***
 Kullanım şekli clean_punch() fonksiyonu ile aynıdır. Durak kelimeleri temizler ve objenin değişkenlerini ***değiştirmez.***
+
+zip token liste formatı : [(token_1:str, token_tipi_1:str, token_span_1:tupple),...]
 
 ``` python
 from trnlp import TrnlpToken
